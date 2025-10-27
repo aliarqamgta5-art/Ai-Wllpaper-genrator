@@ -1,0 +1,5 @@
+{
+  "name": "AI Wallpaper Generator",
+  "description": "Generate unique and realistic desktop wallpapers using AI based on your text prompts.",
+  "requestFramePermissions": []
+}
